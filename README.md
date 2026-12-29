@@ -14,6 +14,10 @@ I'm a technology builder exploring **AI/ML, cloud engineering and cybersecurity*
 
 ## 🚀 Selected projects
 
+![Animated conceptual project lab showcasing GOD-X, Sentinel Grid, ReflectAI and Portrait Maker.](./project-lab.gif)
+
+*Concept illustrations of selected public prototypes, not live dashboards.*
+
 | Project | What it demonstrates |
 | --- | --- |
 | **[GOD-X](https://github.com/DIVYANSH327/God-ai-)** | AI research platform • model evaluation • synthetic vision benchmarks • defensive security controls. Release candidate; production cloud validation is pending. |
@@ -23,6 +27,8 @@ I'm a technology builder exploring **AI/ML, cloud engineering and cybersecurity*
 | **[Portrait Maker](https://github.com/DIVYANSH327/Portrait-maker)** | Interactive ASCII portraits • HTML Canvas • TypeScript. |
 
 ## 🧰 Technology toolbox
+
+![Animated systems view: model layer, application layer and cloud/security layer.](./stack-system.gif)
 
 | Focus | Tools and concepts |
 | --- | --- |
