@@ -1,4 +1,4 @@
-![Divyansh Shrivastava — AI, cloud and cybersecurity. Animated neural network.](./neural-header.gif)
+![Divyansh Shrivastava — animated DS monogram reveal with circuitry, AI/ML, cloud and cybersecurity.](./ds-reveal.gif)
 
 ## 👋 Hi, I'm Divyansh
 
